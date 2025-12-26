@@ -1,0 +1,20 @@
+2025-11-03 13:36:57,958 - INFO - Helper is here !
+2025-11-03 13:38:26,319 - DEBUG - This is a debug message 
+2025-11-03 13:38:26,320 - INFO - This is an info message 
+2025-11-03 13:38:26,321 - WARNING - This is a warning
+2025-11-03 13:38:26,322 - ERROR - We encountered an error !
+2025-11-03 13:38:26,323 - CRITICAL - The situation is now critical.
+2025-11-03 13:38:26,325 - INFO - Helper is here !
+2025-11-03 13:40:10,639 - DEBUG - This is a debug message 
+2025-11-03 13:40:10,640 - INFO - This is an info message 
+2025-11-03 13:40:10,641 - WARNING - This is a warning
+2025-11-03 13:40:10,641 - ERROR - We encountered an error !
+2025-11-03 13:40:10,642 - CRITICAL - The situation is now critical.
+2025-11-03 13:40:10,648 - INFO - Helper is here !
+2025-11-03 13:40:20,987 - DEBUG - This is a debug message 
+2025-11-03 13:40:20,987 - INFO - This is an info message 
+2025-11-03 13:40:20,988 - WARNING - This is a warning
+2025-11-03 13:40:20,989 - ERROR - We encountered an error !
+2025-11-03 13:40:20,989 - CRITICAL - The situation is now critical.
+2025-11-03 13:40:20,995 - INFO - Helper is here !
+2025-11-03 13:40:20,995 - INFO - Nothing will be logged from here on if propagate is false 
